@@ -1,0 +1,95 @@
+# ============================================
+# Unreal Engine 5 — MHVerticalSlice
+# ============================================
+
+# Generated / derived — never commit
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Platforms/*/Binaries/
+Platforms/*/Build/
+Platforms/*/Intermediate/
+
+# Plugin generated
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+.vsconfig
+
+# Xcode (harmless to keep)
+*.xcodeproj
+*.xcworkspace
+
+# Compiled binaries
+*.dll
+*.exe
+*.lib
+*.pdb
+*.app
+*.dylib
+*.so
+*.obj
+*.o
+
+# Packaged builds
+Packaged/
+Builds/
+Dist/
+
+# Crash / logs
+*.log
+*.dmp
+Saved/Crashes/
+Saved/Logs/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# UE autosaves and backups
+Content/**/*_BuiltData.uasset.tmp
+*.uasset.tmp
+*.umap.tmp
+*.autosave
+
+# ============================================
+# DELIBERATE EXCEPTIONS
+# ============================================
+
+# Built lighting/nav data IS committed — it is required to
+# launch a region level correctly and rebuilding it per machine
+# is not a thing on a solo project. Tracked via LFS.
+!Content/**/*_BuiltData.uasset
+
+# Config is committed. All of it. Gameplay tags, input, engine
+# settings — losing these loses a day.
+!Config/
+!Config/**
+
+# Scratch content is tracked but quarantined by convention,
+# never referenced from shipping content.
+# (Delete this line and add Content/Developer/ above if it bloats.)
+
+# VS 2022 XML solution format (UE 5.6+)
+*.slnx
