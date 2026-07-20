@@ -64,3 +64,6 @@
 
 # CSVs are your data tables. Keeping them as text means you can
 # diff a balance change. Do not let a wildcard rule swallow them.
+
+# Shell scripts must stay LF or bash breaks on Windows
+*.sh text eol=lf
